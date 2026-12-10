@@ -17,4 +17,4 @@ Email: celestinoxp@hotmail.com
 
 ## 🚀 Support My Work
 
-If you appreciate my contributions and would like to support my work, consider contributing via [GitHub Sponsors](https://github.com/sponsors/celestinoxp).
+If you appreciate my contributions and would like to support my work, consider contributing via [PayPal] Email: celestinoxp@hotmail.com
